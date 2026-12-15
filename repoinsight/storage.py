@@ -1,7 +1,7 @@
 """基于 SQLite 的持久化存储层。
 
 本模块实现 RepoInsight 的核心数据库访问类 ``RepoDatabase``，
-该类封装了提交记录、文件变更、静态分析结果与指标数据的读写操作。
+封装了提交记录、文件变更、静态分析结果与指标数据的读写操作。
 """
 
 from __future__ import annotations
