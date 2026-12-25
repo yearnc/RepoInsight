@@ -33,9 +33,7 @@ repoinsight/
 │   └── report.py          # 分析流水线与报告生成
 ├── tests/                 # 单元测试（70 个用例）
 ├── docs/
-│   ├── analysis/flask/    # Flask 实例分析结果与图表
-│   ├── 大作业报告.md
-│   └── 大作业报告.docx
+│   └── analysis/flask/    # Flask 实例分析结果与图表
 ├── pyproject.toml
 ├── requirements.txt
 ├── LICENSE
@@ -110,7 +108,7 @@ python -m pytest --cov=repoinsight --cov-report=term-missing
 - 函数平均圈复杂度为 1.47，复杂度最高的函数为 `Blueprint.register`（22）；
 - 从 1.0 到 HEAD，函数签名新增 236 个、删除 193 个、修改 29 个。
 
-详细报告见 `docs/大作业报告.docx` 与 `docs/大作业报告.md`。
+完整分析结果见 `docs/analysis/flask/analysis_report.md`。
 
 ## 开源许可
 
